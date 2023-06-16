@@ -1,4 +1,4 @@
-Quizler can be quickly and easily deployed to [Render](https://render.com) under their Free tier at no extra cost
+Quizler can be quickly and easily deployed to [Render](https://render.com) under their Free tier
 
 Once you've created an account / logged into render click the "New +" button 
 
